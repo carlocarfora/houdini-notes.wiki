@@ -1,0 +1,74 @@
+#### Opinputpath Syntax 
+
+This is the syntax for opinputpath, also just for note the Attribute VOP inputs start from 1 not 0 when being referenced!
+
+    op:`opinputpath(".",1)`
+  
+#### Import Fields into Dops
+
+To import a field from SOPS (in my case it was velocity) use a SOP vector field node and a field force node.
+
+To ensure field is read in per-frame set default operation to Set Always.
+
+{{::screenshot_2015-10-04_17-48-37.png|}}
+
+#### Explicit Cache
+
+To resume simulations from midway or through crashes, turn on "Save Checkpoints" in the DOP Network node. Set "Checkpoint File" to a temporary location and set "Checkpoint Trail Length" to a reasonable value i.e 5 frames.
+
+{{:checkpoint_save.jpg|}}
+
+#### Velocity from particles
+
+This came up on ODForce, luckily the project I just worked on did just that so I put together a hip file to show how. 
+
+Basically uses VDB from Particles set to velocity trail to create a new field and we pull the velocity data from the input particles. We name our new field vel so it gets picked up when we source it into DOPS.
+
+{{:velocity_from_particles.zip|}}
+
+#### Switch solver
+
+{{:switch_solver.gif|}}
+
+Trying to understand how the switch solver worked, I came up against a few problems and couldn't quite figure out the help file scene.
+
+In the end thanks to some help from [[https://www.sidefx.com/index.php?option=com_forum&Itemid=172&page=viewtopic&p=189389|SideFX]] forums I was able to come up with a nicely working test scene.
+
+The key thing is to make sure the cloth solver is activated on the first frame, otherwise you get the error: 
+  Error: /obj/AutoDopNetwork/car/emptyobject1: required integer point attribute "initialpid" is missing.
+  
+Switching back to an RBD object from the cloth, you have to ensure that you recalculate the centre of mass with an RBD State node. I still got some funky behaviour after but tweaking the physical parameters of the ground plane and "car" seemed to sort that out. 
+
+{{:switch_solver.zip|}}
+
+#### Measure Area
+
+Came up on the ODForce forums, put together a quick scene to show how you measure area for a bunch of primitives, promote to detail via sum, then back to the primitives so they all have the relevant total area!
+
+{{:measure_area.zip|}}
+
+#### Group Polygon Islands
+
+Another ODForce question, this one uses the Partition SOP along with connectivity to make groups for primitive islands.
+
+{{:group_polygon_islands.zip|}}
+
+#### Attribute Transfer Activate RBD
+
+Activating RBD packed objects using a colour and attribute transfer.
+
+{{:attribute_transfer_active.gif|}}
+
+{{:attribute_transfer_active.zip|}}
+
+#### Hrender
+
+Quick reference to copy paste the settings for a frame range using hrender:
+
+  hrender -v -e -f FRAME_START FRAME_FINISH -d OUT_NODE FILENAME
+
+#### Shadow Matte with takes
+
+Someone on [[http://forums.odforce.net/topic/27235-shadow-catcher-to-match-live-action/|odforce]] wanted to know how to use the shadow matte material with takes. This is a very quick and basic setup to demonstrate.
+
+{{ ::shadow_matte_take.zip |}}

@@ -24,7 +24,7 @@ This came up on ODForce, luckily the project I just worked on did just that so I
 
 Basically uses VDB from Particles set to velocity trail to create a new field and we pull the velocity data from the input particles. We name our new field vel so it gets picked up when we source it into DOPS.
 
-[[files/velocity_from_particles.zip]]
+[velocity_from_particles.zip](files/velocity_from_particles.zip)
 
 #### Switch solver
 
@@ -32,7 +32,7 @@ Basically uses VDB from Particles set to velocity trail to create a new field an
 
 Trying to understand how the switch solver worked, I came up against a few problems and couldn't quite figure out the help file scene.
 
-In the end thanks to some help from [[https://www.sidefx.com/index.php?option=com_forum&Itemid=172&page=viewtopic&p=189389|SideFX]] forums I was able to come up with a nicely working test scene.
+In the end thanks to some help from [SideFX](https://www.sidefx.com/index.php?option=com_forum&Itemid=172&page=viewtopic&p=189389) forums I was able to come up with a nicely working test scene.
 
 The key thing is to make sure the cloth solver is activated on the first frame, otherwise you get the error:
 
@@ -40,19 +40,19 @@ The key thing is to make sure the cloth solver is activated on the first frame, 
   
 Switching back to an RBD object from the cloth, you have to ensure that you recalculate the centre of mass with an RBD State node. I still got some funky behaviour after but tweaking the physical parameters of the ground plane and "car" seemed to sort that out. 
 
-[[files/switch_solver.zip]]
+[switch_solver.zip](files/switch_solver.zip)
 
 #### Measure Area
 
 Came up on the ODForce forums, put together a quick scene to show how you measure area for a bunch of primitives, promote to detail via sum, then back to the primitives so they all have the relevant total area!
 
-[[:measure_area.zip]]
+[measure_area.zip](files/measure_area.zip)
 
 #### Group Polygon Islands
 
 Another ODForce question, this one uses the Partition SOP along with connectivity to make groups for primitive islands.
 
-[[files/group_polygon_islands.zip]]
+[group_polygon_islands.zip](files/group_polygon_islands.zip)
 
 #### Attribute Transfer Activate RBD
 
@@ -60,7 +60,7 @@ Activating RBD packed objects using a colour and attribute transfer.
 
 [[images/attribute_transfer_active.gif]]
 
-[[files/attribute_transfer_active.zip]]
+[attribute_transfer_active.zip](files/attribute_transfer_active.zip)
 
 #### Hrender
 
@@ -70,6 +70,6 @@ Quick reference to copy paste the settings for a frame range using hrender:
 
 #### Shadow Matte with takes
 
-Someone on [[http://forums.odforce.net/topic/27235-shadow-catcher-to-match-live-action/|odforce]] wanted to know how to use the shadow matte material with takes. This is a very quick and basic setup to demonstrate.
+Someone on [odforce](http://forums.odforce.net/topic/27235-shadow-catcher-to-match-live-action/) wanted to know how to use the shadow matte material with takes. This is a very quick and basic setup to demonstrate.
 
-[[files/shadow_matte_take.zip]]
+[shadow_matte_take.zip](files/shadow_matte_take.zip)

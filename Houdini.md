@@ -73,3 +73,9 @@ Quick reference to copy paste the settings for a frame range using hrender:
 Someone on [odforce](http://forums.odforce.net/topic/27235-shadow-catcher-to-match-live-action/) wanted to know how to use the shadow matte material with takes. This is a very quick and basic setup to demonstrate.
 
 [shadow_matte_take.zip](files/shadow_matte_take.zip)
+
+#### Convert sim velocity to vdb
+
+When converting houdini volume velocity to vdb it won't work if they aren't the same dimensions. Default velocity sampling is set to Faces, in the smoke/pyro object change Initial Data/Velocity Sampling to Center and you should get the same dimensions for all 3 vel components.
+
+[source](http://forums.odforce.net/topic/18896-convert-sim-velocity-into-vdb-vector-field/?do=findComment&comment=114143)

@@ -79,3 +79,9 @@ Someone on [odforce](http://forums.odforce.net/topic/27235-shadow-catcher-to-mat
 When converting houdini volume velocity to vdb it won't work if they aren't the same dimensions. Default velocity sampling is set to Faces, in the smoke/pyro object change Initial Data/Velocity Sampling to Center and you should get the same dimensions for all 3 vel components.
 
 [source](http://forums.odforce.net/topic/18896-convert-sim-velocity-into-vdb-vector-field/?do=findComment&comment=114143)
+
+#### Sparks/Sparkler Setup
+
+Hip file for a simple spark/sparkler set up, example video on vimeo.
+
+[CC_sparks.hiplc](files/CCsparks.hiplc)

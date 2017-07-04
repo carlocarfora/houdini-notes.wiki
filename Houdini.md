@@ -84,4 +84,4 @@ When converting houdini volume velocity to vdb it won't work if they aren't the 
 
 Hip file for a simple spark/sparkler set up, example video on vimeo.
 
-[CC_sparks.hiplc](files/CCsparks.hiplc)
+[CC_sparks.hiplc](files/CC_sparks.hiplc)

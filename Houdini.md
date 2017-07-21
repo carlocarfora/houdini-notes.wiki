@@ -85,3 +85,11 @@ When converting houdini volume velocity to vdb it won't work if they aren't the 
 Hip file for a simple spark/sparkler set up, example video on vimeo.
 
 [CC_sparks.hiplc](files/CC_sparks.hiplc)
+
+#### Car on Fire Setup
+
+Hip file for the car on fire scene, example video on vimeo. File is a little large at 29MB as it has a locked node for the car model.
+
+[Car on fire on Vimeo](https://vimeo.com/226452896)
+
+[CC_car_on_fire.hiplc](files/CC_car_on_fire.hiplc)

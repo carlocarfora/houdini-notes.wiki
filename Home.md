@@ -5,7 +5,9 @@ Every effort has been made to credit external sources where possible such as for
 #### Latest updates/change log:
 
 * 2017
-    * 30/06 - Added Spark/Sparkler setup
+    * 27/09 - Added bash script for startioudini to Linux section
+    * 27/09 - Added Car on Fire setup to Houdini section
+    * 30/06 - Added Spark/Sparkler setup to Houdini section
     * 16/06 - Added Linux section
     * 09/05 - Moved over to github wiki
 

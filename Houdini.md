@@ -1,3 +1,9 @@
+#### Contents
+
+[Opinputpath Syntax](Houdini#opinputpath-syntax)
+
+
+
 #### Opinputpath Syntax 
 
 This is the syntax for opinputpath, also just for note the Attribute VOP inputs start from 1 not 0 when being referenced!

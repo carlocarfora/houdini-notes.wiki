@@ -92,4 +92,13 @@ Hip file for the car on fire scene, example video on vimeo. File is a little lar
 
 [Car on fire on Vimeo](https://vimeo.com/226452896)
 
+#### Select connected prim from partial selection
+
+Nice way to select a whole primitive from a partial selection. It can be a partial selection from points, 
+prims, edges, and even using colour to promote selections.
+
+[[images/selectExpand.gif]]
+
+[CC_expandSelect.hip](files/CC_expandSelect.hip)
+
 [CC_car_on_fire.hiplc](files/CC_car_on_fire.hiplc)

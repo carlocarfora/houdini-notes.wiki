@@ -91,6 +91,7 @@ Hip file for a simple spark/sparkler set up, example video on vimeo.
 Hip file for the car on fire scene, example video on vimeo. File is a little large at 29MB as it has a locked node for the car model.
 
 [Car on fire on Vimeo](https://vimeo.com/226452896)
+[CC_car_on_fire.hiplc](files/CC_car_on_fire.hiplc)
 
 #### Select connected prim from partial selection
 
@@ -100,5 +101,3 @@ prims, edges, and even using colour to promote selections.
 [[images/selectExpand.gif]]
 
 [CC_expandSelect.hip](files/CC_expandSelect.hip)
-
-[CC_car_on_fire.hiplc](files/CC_car_on_fire.hiplc)

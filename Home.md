@@ -1,11 +1,14 @@
-Welcome to my houdini notes, where I collect useful info and keep it (sort of) organised for future reference.
+These are my houdini notes, where I collect useful info and keep it (sort of) organised for future reference.
 
 Every effort has been made to credit external sources where possible such as forum posts copied here for safe keeping.
 
 #### Latest updates/change log:
 
+* 2018
+    * 14/02 - Added expand select to Houdini section
+
 * 2017
-    * 27/09 - Added bash script for startioudini to Linux section
+    * 27/09 - Added bash script for start houdini to Linux section
     * 27/09 - Added Car on Fire setup to Houdini section
     * 30/06 - Added Spark/Sparkler setup to Houdini section
     * 16/06 - Added Linux section

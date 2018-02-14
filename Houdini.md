@@ -1,7 +1,19 @@
 #### Contents
 
 [Opinputpath Syntax](Houdini#opinputpath-syntax)
-
+[Import Fields into Dops](Houdini#import-fields-into-dops)
+[Explicit Cache](HHoudini#explicit-cache)
+[Velocity from particles](Houdini#velocity-from-particles)
+[Switch solver](Houdini#switch-solver)
+[Measure Area](Houdini#measure-area)
+[Group Polygon Islands](Houdini#group-polygon-islands)
+[Attribute Transfer Activate RBD](Houdini#attribute-transfer-activate-rbd)
+[Hrender](Houdini#hrender)
+[Shadow Matte with takes](Houdini#shadow-matte-with-takes)
+[Convert sim velocity to vdb](Houdini#convert-sim-velocity-to-vdb)
+[Sparks/Sparkler Setup](Houdini#sparkssparkler-setup)
+[Car on Fire Setup](Houdini#car-on-fire-setup)
+[Select connected prim from partial selection](Houdini#select-connected-prim-from-partial-selection)
 
 
 #### Opinputpath Syntax 
@@ -96,7 +108,7 @@ Hip file for a simple spark/sparkler set up, example video on vimeo.
 
 Hip file for the car on fire scene, example video on vimeo. File is a little large at 29MB as it has a locked node for the car model.
 
-[Car on fire on Vimeo](https://vimeo.com/226452896)
+[Car on fire on Vimeo](https://vimeo.com/226452896)  
 [CC_car_on_fire.hiplc](files/CC_car_on_fire.hiplc)
 
 #### Select connected prim from partial selection

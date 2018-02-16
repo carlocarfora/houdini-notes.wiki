@@ -133,4 +133,4 @@ had a great explanation.
 Watch the video to see it in action.
 
 [Simple Vex Raytracing on Vimeo](https://vimeo.com/256054658)  
-[CC_raytrace.hip](files/CC_raytrace.hip)
+[CC_raytrace.hip](files/CC_rayTrace.hip)

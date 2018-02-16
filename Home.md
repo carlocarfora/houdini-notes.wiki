@@ -5,6 +5,7 @@ Every effort has been made to credit external sources where possible such as for
 #### Latest updates/change log:
 
 * 2018
+    * 16/02 - Added Simple Vex Raytracer to Houdini section
     * 14/02 - Added expand select to Houdini section
 
 * 2017

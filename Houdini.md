@@ -14,6 +14,7 @@
 [Sparks/Sparkler Setup](Houdini#sparkssparkler-setup)  
 [Car on Fire Setup](Houdini#car-on-fire-setup)  
 [Select connected prim from partial selection](Houdini#select-connected-prim-from-partial-selection)  
+[Simple Vex Raytracer](Houdini#simple-vex-raytracer)  
 
 
 #### Opinputpath Syntax 
@@ -119,3 +120,17 @@ prims, edges, and even using colour to promote selections.
 [[images/selectExpand.gif]]
 
 [CC_expandSelect.hip](files/CC_expandSelect.hip)
+
+#### Simple Vex Raytracer
+
+This is a simple VEX raytracer that I put together for learning purposes. It starts from simple intersections 
+and ends with a simple image that has shadows, diffuse shading, anti-aliasing, phong + blinn highlights, an area light, a sphere with basic reflection and depth of field.
+
+A few sources to credit for help, [this](https://tmdag.com/vopraytracer-pt1/) tutorial was the start and I ported most of it over from VOPS to VEX. [This](https://vimeo.com/228370204) video was very helpful in implementing an area light, and [this](https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/reflection-refraction-fresnel) website helped understand the basics of implementing reflection. For 
+the depth of field implementation [this](http://cg.skeelogy.com/depth-of-field-using-raytracing/) website 
+had a great explanation.
+
+Watch the video to see it in action.
+
+[Simple Vex Raytracing on Vimeo](https://vimeo.com/256054658)  
+[CC_raytrace.hip](files/CC_raytrace.hip)

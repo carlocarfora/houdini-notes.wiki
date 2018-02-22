@@ -15,6 +15,7 @@
 [Car on Fire Setup](Houdini#car-on-fire-setup)  
 [Select connected prim from partial selection](Houdini#select-connected-prim-from-partial-selection)  
 [Simple Vex Raytracer](Houdini#simple-vex-raytracer)  
+[Pyro Vorticles and Turbulence Masking](Houdini#pyro-vorticles-and-turbulence-masking)  
 
 
 #### Opinputpath Syntax 
@@ -134,3 +135,11 @@ Watch the video to see it in action.
 
 [Simple Vex Raytracing on Vimeo](https://vimeo.com/256054658)  
 [CC_raytrace.hip](files/CC_rayTrace.hip)
+
+#### Pyro Vorticles and Turbulence Masking
+
+An example scene showing two different ways of adding detail to a pyro sim using vorticles and turbulence masking. The detail is targeted at high pressure areas.
+
+[[images/pyro_turbulence.gif]]
+
+[CC_expandSelect.hip](files/CC_pyroTurbulence.hip)

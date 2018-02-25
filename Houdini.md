@@ -16,6 +16,7 @@
 [Select connected prim from partial selection](Houdini#select-connected-prim-from-partial-selection)  
 [Simple Vex Raytracer](Houdini#simple-vex-raytracer)  
 [Pyro Vorticles and Turbulence Masking](Houdini#pyro-vorticles-and-turbulence-masking)  
+[Houdini Car Rig](Houdini#houdini-car-rig)  
 
 
 #### Opinputpath Syntax 
@@ -142,4 +143,13 @@ An example scene showing two different ways of adding detail to a pyro sim using
 
 [[images/pyro_turbulence.gif]]
 
-[CC_expandSelect.hip](files/CC_pyroTurbulence.hip)
+[CC_pyroTurbulence.hip](files/CC_pyroTurbulence.hip)
+
+#### Houdini Car Rig
+
+I have had some interest for a while about a scene file or HDA for the car rig I posted up on Vimeo. While unfortunately it was built in a non-commercial edition 
+of HOudini, I decided to clean it up a bit and release it for download.
+
+[Houdini Car Rig](https://vimeo.com/150671384)  
+
+[CC_houdini_car_rig.zip](files/CC_houdini_car_rig.zip)

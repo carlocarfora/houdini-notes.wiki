@@ -148,8 +148,8 @@ An example scene showing two different ways of adding detail to a pyro sim using
 #### Houdini Car Rig
 
 I have had some interest for a while about a scene file or HDA for the car rig I posted up on Vimeo. While unfortunately it was built in a non-commercial edition 
-of HOudini, I decided to clean it up a bit and release it for download.
+of Houdini, I decided to clean it up a bit and release it for download.
 
 [Houdini Car Rig](https://vimeo.com/150671384)  
 
-[CC_houdini_car_rig.zip](files/CC_houdini_car_rig.zip)
+[CC_houdiniCarRig.zip](files/CC_houdiniCarRig.zip)

@@ -5,6 +5,7 @@ Every effort has been made to credit external sources where possible such as for
 #### Latest updates/change log:
 
 * 2018
+    * 11/05 - Added Matcap to Houdini section
     * 25/02 - Added Houdini Car Rig to Houdini section
     * 16/02 - Added Pyro Vorticles and Turbulence Masking to Houdini section
     * 16/02 - Added Simple Vex Raytracer to Houdini section

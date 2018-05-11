@@ -141,8 +141,7 @@ Watch the video to see it in action.
 
 An example scene showing two different ways of adding detail to a pyro sim using vorticles and turbulence masking. The detail is targeted at high pressure areas.
 
-[[images/pyro_turbulence.gif]]
-
+[[images/pyro_turbulence.gif]]  
 [CC_pyroTurbulence.hip](files/CC_pyroTurbulence.hip)
 
 #### Houdini Car Rig
@@ -153,3 +152,10 @@ of Houdini, I decided to clean it up a bit and release it for download.
 [Houdini Car Rig](https://vimeo.com/150671384)  
 
 [CC_houdiniCarRig.zip](files/CC_houdiniCarRig.zip)
+
+#### Matcap Material
+
+Here's a simple example of a matcap material for Mantra.
+
+[[images/matcapExample.jpg]]  
+[CC_matcap.hip](files/CC_matcap.hip)

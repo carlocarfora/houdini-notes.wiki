@@ -18,8 +18,8 @@
 [Pyro Vorticles and Turbulence Masking](Houdini#pyro-vorticles-and-turbulence-masking)  
 [Houdini Car Rig](Houdini#houdini-car-rig)  
 [Matcap Material](Houdini#matcap-material)  
-[Dual Rest Blend in SOPs](Houdini#matcap-material)  
-[Pyro Displacement](Houdini#matcap-material)  
+[Dual Rest Blend in SOPs](Houdini#dual-rest-blend-in-sops)  
+[Pyro Displacement](Houdini#pyro-render-time-displacement)  
 
 
 #### Opinputpath Syntax 

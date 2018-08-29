@@ -17,6 +17,9 @@
 [Simple Vex Raytracer](Houdini#simple-vex-raytracer)  
 [Pyro Vorticles and Turbulence Masking](Houdini#pyro-vorticles-and-turbulence-masking)  
 [Houdini Car Rig](Houdini#houdini-car-rig)  
+[Matcap Material](Houdini#matcap-material)  
+[Dual Rest Blend in SOPs](Houdini#matcap-material)  
+[Pyro Displacement](Houdini#matcap-material)  
 
 
 #### Opinputpath Syntax 
@@ -159,3 +162,17 @@ Here's a simple example of a matcap material for Mantra.
 
 [[images/matcapExample.jpg]]  
 [CC_matcap.hip](files/CC_matcap.hip)
+
+#### Dual Rest Blend in SOPs
+
+Simple setup for doing a dual rest blend in SOPs. I find this simple/quick to do and lets me cache out my volume with just the blended rest fields.
+
+[[images/restfields.gif]]  
+[CC_restFields.hip](files/CC_restFields.hip)
+
+#### Pyro Render Time Displacement
+
+Setup for displacing pyro sims at render time for extra detail. I've gone extreme with these examples to illustrate the point, subtle usage to get extra detail I find works best. I've also used the dual rest blend setup in this.
+
+[[images/pyroDisplace.gif]]  
+[CC_pyroDisplacement.hip](files/CC_pyroDisplacement.hip)

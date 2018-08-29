@@ -5,6 +5,8 @@ Every effort has been made to credit external sources where possible such as for
 #### Latest updates/change log:
 
 * 2018
+    * 29/08 - Added Pyro Render Time Displacement to Houdini section
+    * 29/08 - Added Dual Rest Blend in SOPs to Houdini section
     * 11/05 - Added Matcap to Houdini section
     * 25/02 - Added Houdini Car Rig to Houdini section
     * 16/02 - Added Pyro Vorticles and Turbulence Masking to Houdini section

@@ -5,6 +5,7 @@ Every effort has been made to credit external sources where possible such as for
 #### Latest updates/change log:
 
 * 2018
+    * 29/08 - Added Image sequence to gif in Linux section
     * 29/08 - Added Pyro Render Time Displacement to Houdini section
     * 29/08 - Added Dual Rest Blend in SOPs to Houdini section
     * 11/05 - Added Matcap to Houdini section

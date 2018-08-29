@@ -22,3 +22,9 @@ The line starting vblank is also particular to my type of laptop which has an nv
 
 	vblank_mode=0 primusrun houdini
 
+#### Image sequence to gif
+
+Command to create gif from image sequence using imagemagick. Adjust scale and fuzz to balance quality/size.
+
+	convert -scale 30% -delay 4 -loop 0 -layers Optimize -fuzz 10% *.jpg restfields.gif
+

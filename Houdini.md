@@ -174,5 +174,5 @@ Simple setup for doing a dual rest blend in SOPs. I find this simple/quick to do
 
 Setup for displacing pyro sims at render time for extra detail. I've gone extreme with these examples to illustrate the point, subtle usage to get extra detail I find works best. I've also used the dual rest blend setup in this.
 
-[[images/pyroDisplace.gif]]  
+[[images/pyroDisplacement.gif]]  
 [CC_pyroDisplacement.hip](files/CC_pyroDisplacement.hip)

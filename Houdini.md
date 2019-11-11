@@ -20,6 +20,8 @@
 [Matcap Material](Houdini#matcap-material)  
 [Dual Rest Blend in SOPs](Houdini#dual-rest-blend-in-sops)  
 [Pyro Displacement](Houdini#pyro-render-time-displacement)  
+[Matrix Math Stuff](Houdini#matrix-math-stuff)  
+
 
 
 #### Opinputpath Syntax 
@@ -176,3 +178,90 @@ Setup for displacing pyro sims at render time for extra detail. I've gone extrem
 
 [[images/pyroDisplacement.gif]]  
 [CC_pyroDisplacement.hip](files/CC_pyroDisplacement.hip)
+
+#### Matrix Math Stuff
+
+I am forever forgetting this stuff, I don't do it regularly enough to keep it in my head and when I do I'm always flailing around. This is for when I have to get any matrix alignment stuff done. It would be extra nice to wrap them up into some handy attribute wrangle tools at some point as well for extra ease of use and also to get the concepts permanently down.
+
+
+Rotating randomly with @orient
+```
+// Create local axis via double cross method
+vector y_up = {0,1,0};
+vector x_axis = normalize(v@v);
+vector z_axis_temp = cross(y_up, x_axis);
+vector y_axis = normalize(cross(x_axis,z_axis_temp));
+vector z_axis = normalize(cross(x_axis, y_axis));
+
+// Vis axis
+v@x = x_axis;
+v@y = y_axis;
+v@z = z_axis;
+
+// Create matrix from axis
+// maketransform() only takes 2 axis and creates 
+// the third itself orthogonally
+matrix3 mat3 = maketransform(z_axis, y_axis);
+f@determinant = determinant(mat3);
+
+// Some random rotation stuff
+float rot = sin(((@Time+@ptnum)*2))*360;
+float rot_range = radians(fit(rot,-360, 360, -18.0, 18.0));
+
+// rotate() creates a rotation matrix and can either
+// operate on an existing matrix and return that or 
+// needs a blank matrix which is why we use the ident()
+// function and a new matrix variable
+matrix3 mat3_rotate = ident();
+rotate(mat3_rotate, rot_range, x_axis);
+
+// It's not necessary to multiply the 2 matrices together 
+// if using rotate() on the existing matrix but it's here
+// for reference sake
+mat3 *= mat3_rotate;
+@orient = quaternion(mat3); 
+```
+
+World space to origin
+```
+// Pick a point on mesh to align from
+int point_num = chi("point");
+
+// Find neighbouring points to create axis from 
+// using double cross
+vector p0_pos = point(0, "P", point_num);
+int p1_num = neighbour(0, point_num, 0);
+int p2_num = neighbour(0, point_num, 1);
+vector p1_pos = point(0, "P", p1_num);
+vector p2_pos = point(0, "P", p2_num);
+
+vector p0_p1 = normalize(p0_pos - p1_pos);
+vector p0_p2 = normalize(p0_pos - p2_pos);
+vector y_up = normalize(cross(p0_p2,p0_p1));
+
+v@z = normalize(p0_pos - p1_pos);
+v@y = y_up;
+
+// create 4x4 transform matrix 
+4@m = maketransform(v@z, v@y, p0_pos);
+matrix rot = maketransform(v@z, v@y);
+
+// Invert matrix to move object to origin
+matrix m_invert = invert(4@m);
+@P *= m_invert;
+
+// This rotates the normal vector by the matrix
+// to restore the original normal direction
+@N = vtransform(@N, m_invert);
+```
+
+Origin to world space
+```
+matrix t_mat = point(1, "m", 0);
+@P *= t_mat;
+
+// This rotates the normal vector by the matrix
+// to restore the original normal direction
+@N = vtransform(@N, t_mat);
+```
+

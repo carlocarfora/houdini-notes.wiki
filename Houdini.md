@@ -185,7 +185,7 @@ I am forever forgetting this stuff, I don't do it regularly enough to keep it in
 
 
 Rotating randomly with @orient
-```
+``` C
 // Create local axis via double cross method
 vector y_up = {0,1,0};
 vector x_axis = normalize(v@v);
@@ -223,7 +223,7 @@ mat3 *= mat3_rotate;
 ```
 
 World space to origin
-```
+``` C
 // Pick a point on mesh to align from
 int point_num = chi("point");
 
@@ -256,7 +256,7 @@ matrix m_invert = invert(4@m);
 ```
 
 Origin to world space
-```
+``` C
 matrix t_mat = point(1, "m", 0);
 @P *= t_mat;
 
@@ -265,3 +265,17 @@ matrix t_mat = point(1, "m", 0);
 @N = vtransform(@N, t_mat);
 ```
 
+Transform from packed intrinsic
+``` C
+// Take intrinsic transform matrix from packed object
+matrix xform = primintrinsic(0,"packedfulltransform", 0);
+matrix3 xform3 = matrix3(xform);
+
+// Multiply N and up by the transform matrix to move it
+// into the correct position
+@N = {1,0,0}*xform3;
+@up = {0,1,0}*xform3;
+
+// Alternativel, create an orient from the matrix
+@orient = quaternion(mat3);
+```

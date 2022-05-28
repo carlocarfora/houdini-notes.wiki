@@ -21,7 +21,7 @@
 [Dual Rest Blend in SOPs](Houdini#dual-rest-blend-in-sops)  
 [Pyro Displacement](Houdini#pyro-render-time-displacement)  
 [Matrix Math Stuff](Houdini#matrix-math-stuff)  
-
+[Instancing with Arnold](Houdini#instancing-with-arnold) 
 
 
 #### Opinputpath Syntax 
@@ -279,3 +279,13 @@ matrix3 xform3 = matrix3(xform);
 // Alternativel, create an orient from the matrix
 @orient = quaternion(mat3);
 ```
+
+#### Instancing with Arnold
+
+When instancing with alembic files there's a couple of useful things to know that aren't clear in the Arnold docs.
+
+To instance efficiently with packed Alembics you can instance the alembic's straight onto the points with copy to points. Some tips for this workflow: 
+* Keep all the different variations in one alembic and use the `path` attribute to vary per point.
+* Make sure to tick `Pack and Instance`. Sounds counter-intuitive since you've already got packed alembics but if you check the .ass file you'll see unticked it creates alembic nodes but ticked it creates ginstance nodes.
+* Create a prim attribute on the packed alembics prior to instancing `i@ar_make_instance = 1`. This will enable auto-instancing.
+* Use the `s@instancefile = <path_to_file>.ass` attribute to point to .ass files if you want to instance .ass directly. Make sure to add the Instance tab to the geometry node if using copy to points. 

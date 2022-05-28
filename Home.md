@@ -4,6 +4,8 @@ Every effort has been made to credit external sources where possible such as for
 
 #### Latest updates/change log:
 
+* 2022
+    * 28/05 - Instancing with Arnold added to Houdini section
 * 2019
     * 11/11 - VEX matrix math stuff
 * 2018

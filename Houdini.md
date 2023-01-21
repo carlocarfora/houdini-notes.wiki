@@ -22,6 +22,8 @@
 [Pyro Displacement](Houdini#pyro-render-time-displacement)  
 [Matrix Math Stuff](Houdini#matrix-math-stuff)  
 [Instancing with Arnold](Houdini#instancing-with-arnold) 
+[Volume Rendering in Arnold](Houdini#volume-rendering-arnold) 
+
 
 
 #### Opinputpath Syntax 
@@ -289,3 +291,16 @@ To instance efficiently with packed Alembics you can instance the alembic's stra
 * Make sure to tick `Pack and Instance`. Sounds counter-intuitive since you've already got packed alembics but if you check the .ass file you'll see unticked it creates alembic nodes but ticked it creates ginstance nodes.
 * Create a prim attribute on the packed alembics prior to instancing `i@ar_make_instance = 1`. This will enable auto-instancing.
 * Use the `s@instancefile = <path_to_file>.ass` attribute to point to .ass files if you want to instance .ass directly. Make sure to add the Instance tab to the geometry node if using copy to points. 
+
+#### Volume Rendering in Arnold
+
+It's often easy to see render times skyrocket when rendering volumes in Arnold. To keep render times down, when rendering volume passes seperately you can try the following:
+
+* Set Camera AA to 1 along with all other samples
+* Set all Ray Depths to 0
+* Only add lights the you need in the pass
+
+Volume rendering uses the volume samples in lights, by setting the camera AA to 1 it becomes easier to control the rays being fired into the scene and keep your render times controllable. 
+
+Increase the Volume Depth as you might need for indirect lighting.
+

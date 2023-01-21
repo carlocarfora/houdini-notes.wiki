@@ -4,6 +4,8 @@ Every effort has been made to credit external sources where possible such as for
 
 #### Latest updates/change log:
 
+* 2023
+    * 21/01 - Volume Rendering in Arnold added to Houdini section
 * 2022
     * 28/05 - Instancing with Arnold added to Houdini section
 * 2019

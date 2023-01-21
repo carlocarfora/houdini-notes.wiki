@@ -21,7 +21,7 @@
 [Dual Rest Blend in SOPs](Houdini#dual-rest-blend-in-sops)  
 [Pyro Displacement](Houdini#pyro-render-time-displacement)  
 [Matrix Math Stuff](Houdini#matrix-math-stuff)  
-[Instancing with Arnold](Houdini#instancing-with-arnold) 
+[Instancing with Arnold](Houdini#instancing-with-arnold)  
 [Volume Rendering in Arnold](Houdini#volume-rendering-arnold) 
 
 
@@ -257,7 +257,7 @@ matrix m_invert = invert(4@m);
 @N = vtransform(@N, m_invert);
 ```
 
-Origin to world space
+Origin ss world space
 ``` C
 matrix t_mat = point(1, "m", 0);
 @P *= t_mat;
